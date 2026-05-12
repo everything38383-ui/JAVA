@@ -1,0 +1,9 @@
+flowcharts and pseudocodes:
+    flowcharts: diagram to represent solutionsof problems.
+        components:
+            oval : start/end
+            parallogram : input/output
+            rectangle : process 
+            diamond : decision
+            arrow : next step
+    pseudocodes: simple code writing way to understand what will be the process.
